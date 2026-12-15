@@ -9,7 +9,7 @@
         "Recruit the Executive Director and initial regionally rooted leadership.",
         "Assess local party health, candidate opportunities, and existing volunteer capacity.",
         "Approve a phased staffing budget and establish centrally supported organizing tools.",
-        "Start weekly coordination and plan monthly in-person training."
+        "Start weekly coordination and plan monthly training."
       ],
       outcomes: [
         "An accountable state lead and initial regional team.",
