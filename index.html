@@ -422,6 +422,12 @@ ul.bare{list-style:none}
 ul.bare li{position:relative;padding-left:20px;margin-bottom:8px}
 ul.bare li::before{content:"";position:absolute;left:0;top:.72em;width:7px;height:1.5px;background:var(--ink-3)}
 .roster li{margin-bottom:9px}
+.roster .rrole{display:block;font-family:"Libre Franklin",sans-serif;font-size:12px;line-height:1.45;color:var(--ink-3)}
+.roster .rrole:first-of-type{color:var(--ink-2);font-weight:600;margin-top:2px}
+.roster li:has(.rrole){margin-bottom:15px}
+.rnote{display:block;font-family:"Libre Franklin",sans-serif;font-size:11.5px;color:var(--ink-3);margin:-2px 0 12px}
+.tgrid{grid-template-columns:1.25fr 1fr;align-items:start;margin-bottom:18px}
+@media (max-width:760px){.tgrid{grid-template-columns:1fr}}
 .roster a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--border-2);transition:color .15s,border-color .15s}
 .roster a:hover{color:var(--accent);border-bottom-color:var(--accent)}
 ol.num{list-style:none;counter-reset:n}
@@ -1270,14 +1276,14 @@ a.chap:hover .arwx{color:var(--accent)}
       <span class="fs">Total federal election-cycle spending is up 85% since the 2012 cycle. The machines described above are the structures built to receive that money. A single 2020 gift to one of them is larger than most organizations will raise in a decade.</span>
     </div>
     <div class="fb">
-      <svg class="chart" viewBox="0 0 980 406" role="img" aria-label="Federal election cycle spending rising from 8.6 billion dollars in 2016 to 15.9 billion in 2024, about half of it spent on media, with the 1.6 billion Marble Freedom Trust gift shown to scale beside it.">
+      <svg class="chart" viewBox="0 0 980 406" role="img" aria-label="Federal election cycle spending rising from 8.6 billion dollars in the 2012 cycle, in 2024 dollars, to 15.9 billion in 2024, about half of it spent on media, with the 1.6 billion Marble Freedom Trust gift shown to scale beside it.">
         <g font-family="Libre Franklin, sans-serif">
           <text x="0" y="16" font-size="11" font-weight="800" fill="var(--ink-3)" letter-spacing="1.4">TOTAL FEDERAL ELECTION-CYCLE SPEND</text>
 
           <!-- 2016: 8.6B -->
           <rect x="0" y="40" width="352" height="46" rx="5" fill="var(--s2)" opacity=".55"/>
           <text x="14" y="69" font-size="19" font-weight="800" fill="var(--ink)">$8.6B</text>
-          <text x="366" y="68" font-size="12.5" font-weight="700" fill="var(--ink-3)">2016</text>
+          <text x="366" y="68" font-size="12.5" font-weight="700" fill="var(--ink-3)">2012 <tspan font-weight="600" font-size="11">· in 2024 dollars</tspan></text>
 
           <!-- 2020: 14.4B -->
           <rect x="0" y="100" width="590" height="46" rx="5" fill="var(--s2)" opacity=".78"/>
@@ -1313,9 +1319,9 @@ a.chap:hover .arwx{color:var(--accent)}
           <text x="80" y="377" font-size="12" font-weight="600" fill="var(--ink-2)">Marble Freedom Trust, 2020. The largest political advocacy donation in U.S. history.</text>
           <text x="80" y="393" font-size="12" font-weight="600" fill="var(--ink-2)">A single 2020 gift to a new Conservative organization, just one part of the MAGA ecosystem.</text>
         </g>
-      </svg><!-- MCHART:START --><div class="mchart" role="group" aria-label="Federal election cycle spending: 8.6 billion dollars in 2016, 14.4 billion in 2020, 15.9 billion in 2024, up 85 percent. Marble Freedom Trust gift of 1.6 billion in 2020.">
+      </svg><!-- MCHART:START --><div class="mchart" role="group" aria-label="Federal election cycle spending: 8.6 billion dollars in the 2012 cycle in 2024 dollars, 14.4 billion in 2020, 15.9 billion in 2024, up 85 percent. Marble Freedom Trust gift of 1.6 billion in 2020.">
 <div class="mc-sub">Total federal election-cycle spend</div>
-<div class="mc-row"><div class="mc-lab"><b>2016</b><span class="mc-val">$8.6B</span></div><span class="mc-track"><span class="mc-bar" style="width:54.1%;background:color-mix(in srgb,var(--terra) 45%,var(--ground));height:22px"></span></span></div>
+<div class="mc-row"><div class="mc-lab"><b>2012 <span style="font-weight:600">(2024 dollars)</span></b><span class="mc-val">$8.6B</span></div><span class="mc-track"><span class="mc-bar" style="width:54.1%;background:color-mix(in srgb,var(--terra) 45%,var(--ground));height:22px"></span></span></div>
 <div class="mc-row"><div class="mc-lab"><b>2020</b><span class="mc-val">$14.4B</span></div><span class="mc-track"><span class="mc-bar" style="width:90.6%;background:color-mix(in srgb,var(--terra) 75%,var(--ground));height:22px"></span></span></div>
 <div class="mc-row"><div class="mc-lab"><b>2024</b><span class="mc-val" style="color:var(--accent)">$15.9B &middot; +85% since the 2012 cycle</span></div><span class="mc-track"><span class="mc-bar" style="width:100.0%;background:var(--accent);height:22px"></span><i style="position:absolute;left:48.3%;top:-3px;bottom:-3px;width:2px;background:var(--ground)"></i></span></div>
 <p class="mc-note" style="margin-top:4px"><b>About 50% went to media:</b> $7.68B (51.7%) on TV, radio, digital, mail and media consultants. Fundraising 11.3% · Unclassified 7.9% · Salaries 7.0% · Administrative and other 22.1% of $14.9B in candidate and committee spending.</p>
@@ -1324,7 +1330,7 @@ a.chap:hover .arwx{color:var(--accent)}
 <p class="mc-note">The largest political advocacy donation in U.S. history. A single 2020 gift to a new Conservative organization, just one part of the MAGA ecosystem.</p>
 </div><!-- MCHART:END -->
     </div>
-    <figcaption><b>Source:</b> The 80 capital allocation memo, opposition analysis; OpenSecrets federal cycle totals. Media share: OpenSecrets Cost of Election and Expenditures, 2023–2024 cycle ($7.68B of $14.9B in candidate and committee spending); FEC 24-month summary; AdImpact 2023–2024 cycle-in-review.</figcaption>
+    <figcaption><b>Source:</b> The 80 capital allocation memo, opposition analysis; OpenSecrets federal cycle totals; the 2012 cycle total of $6.3B is shown in 2024 dollars. Media share: OpenSecrets Cost of Election and Expenditures, 2023–2024 cycle ($7.68B of $14.9B in candidate and committee spending); FEC 24-month summary; AdImpact 2023–2024 cycle-in-review.</figcaption>
   </figure>
 
   <div class="callout t">
@@ -2308,45 +2314,53 @@ a.chap:hover .arwx{color:var(--accent)}
 
   <p class="lead prose">Permanent infrastructure depends on people as much as capital. This section carries the senior team, the operators, and the advisers who have signed on.</p>
 
-  <div class="grid g3">
+  <div class="grid tgrid">
     <div class="card fill">
-      <span class="idx">Founders</span>
+      <span class="idx">Executive Team</span>
       <ul class="bare roster">
-        <li><a href="https://www.linkedin.com/in/william-derrough/" target="_blank" rel="noopener">Bill Derrough</a></li>
-        <li><a href="https://www.linkedin.com/in/gdouglasjones/" target="_blank" rel="noopener">Doug Jones</a></li>
-        <li><a href="https://www.progressivepolicy.org/people/will-marshall-2/" target="_blank" rel="noopener">Will Marshall</a></li>
+        <li><a href="https://www.linkedin.com/in/davidpachter/" target="_blank" rel="noopener">David Pachter</a><span class="rrole">CEO / Capital Formation</span><span class="rrole">Multi-exited entrepreneur · Co-Founder and Executive Chairman, JumpCrew</span></li>
+        <li><a href="https://www.linkedin.com/in/kahlilbyrd/" target="_blank" rel="noopener">Kahlil (KB) Byrd</a><span class="rrole">Execution, Operating / Capital Formation</span><span class="rrole">Tech and political entrepreneur · Senior Advisor and Board Member, With Honor · former CEO, Americans Elect</span></li>
+        <li><a href="https://www.linkedin.com/in/lavora-barnes-1306591/" target="_blank" rel="noopener">LaVora Barnes</a><span class="rrole">Party Infrastructure / Talent Pipeline</span><span class="rrole">Former Chair, Michigan Democratic Party · Obama campaign alum</span></li>
+        <li><a href="https://www.linkedin.com/in/john-avlon/" target="_blank" rel="noopener">John Avlon</a><span class="rrole">Strategy, Message / Capital Formation</span><span class="rrole">Former Democratic candidate for U.S. House (NY-1) · presidential historian · formerly CNN, Daily Beast</span></li>
       </ul>
     </div>
     <div class="card fill">
-      <span class="idx">Board</span>
+      <span class="idx">Operations</span>
       <ul class="bare roster">
-        <li><a href="https://www.linkedin.com/in/lavora-barnes-1306591/" target="_blank" rel="noopener">LaVora Barnes</a></li>
-        <li><a href="https://www.linkedin.com/in/kahlilbyrd/" target="_blank" rel="noopener">Kahlil (KB) Byrd</a></li>
-        <li><a href="https://www.linkedin.com/in/lindsay-lewis-13730489/" target="_blank" rel="noopener">Lindsay Lewis</a></li>
-        <li><a href="https://www.linkedin.com/in/davidpachter/" target="_blank" rel="noopener">David Pachter</a></li>
+        <li><a href="https://www.linkedin.com/in/stephanie-l-jules/" target="_blank" rel="noopener">Stephanie Jules</a><span class="rrole">Operations</span></li>
+        <li>Caplin &amp; Drysdale<span class="rrole">Legal counsel</span></li>
       </ul>
     </div>
+  </div>
+
+  <div class="grid tgrid">
     <div class="card fill">
-      <span class="idx">Senior Advisors</span>
+      <span class="idx">Visionaries</span>
       <ul class="bare roster">
-        <li><a href="https://www.linkedin.com/in/john-avlon/" target="_blank" rel="noopener">John Avlon</a></li>
-        <li><a href="https://www.stuloeser.com/stu-loeser" target="_blank" rel="noopener">Stu Loeser &amp; Co</a></li>
+        <li><a href="https://www.linkedin.com/in/william-derrough/" target="_blank" rel="noopener">Bill Derrough</a><span class="rrole">Driver / Capital Formation</span><span class="rrole">Chairman, Global Debt Advisory, Jefferies · former Treasurer, Democratic National Committee</span></li>
+        <li><a href="https://www.progressivepolicy.org/people/will-marshall-2/" target="_blank" rel="noopener">Will Marshall</a><span class="rrole">Policy / Ecosystem</span><span class="rrole">President, Progressive Policy Institute · former Co-Founder, Democratic Leadership Council</span></li>
+        <li><a href="https://www.linkedin.com/in/lindsay-lewis-13730489/" target="_blank" rel="noopener">Lindsay Lewis</a><span class="rrole">Policy / Ecosystem</span><span class="rrole">CEO, Progressive Policy Institute · former National Finance Director, DNC</span></li>
+        <li><a href="https://www.linkedin.com/in/gdouglasjones/" target="_blank" rel="noopener">Doug Jones</a><span class="rrole">Electeds</span><span class="rrole">Former United States Senator · former candidate for Governor, Alabama</span></li>
       </ul>
     </div>
+    <div>
+    <div class="card fill" style="margin-bottom:18px">
+    <span class="idx">Strategic Partners</span>
+    <ul class="bare roster">
+      <li><a href="https://www.stuloeser.com/stu-loeser" target="_blank" rel="noopener">Stu Loeser &amp; Company</a><span class="rrole">Communications</span><span class="rrole">Stu Loeser, Founding Principal</span></li>
+      <li>M+C Saatchi Consulting<span class="rrole">Brand</span><span class="rrole">Spencer Schrage, Managing Director · Cody Boeger</span></li>
+      <li>Dewey Square Group<span class="rrole">Political / Strategic Planning</span><span class="rrole">Chris Curry, Principal</span></li>
+      <li>CDE Strategies<span class="rrole">Fundraising</span><span class="rrole">Diana Fassbender and Emily Ison Hawkins, Founders and Partners</span></li>
+    </ul>
+  </div>
     <div class="card fill">
-      <span class="idx">Team</span>
-      <ul class="bare roster">
-        <li><a href="https://www.linkedin.com/in/stephanie-l-jules/" target="_blank" rel="noopener">Stephanie Jules</a></li>
-        <li><a href="https://www.linkedin.com/in/colin-mortimer/" target="_blank" rel="noopener">Colin Mortimer</a></li>
-      </ul>
-    </div>
-    <div class="card fill">
-      <span class="idx">Partners</span>
-      <ul class="bare roster">
-        <li><a href="https://cnliberalism.org/" target="_blank" rel="noopener">Center for New Liberalism</a></li>
-        <li><a href="https://www.progressivepolicy.org/" target="_blank" rel="noopener">Progressive Policy Institute (PPI)</a></li>
-        <li>The Chairs Project</li>
-      </ul>
+    <span class="idx">Investments</span>
+    <ul class="bare roster">
+      <li>The Chairs Project<span class="rrole">State party chair program</span></li>
+      <li><a href="https://cnliberalism.org/" target="_blank" rel="noopener">Center for New Liberalism</a><span class="rrole">Young Center-Left grassroots network</span><span class="rrole"><a href="https://www.linkedin.com/in/colin-mortimer/" target="_blank" rel="noopener">Colin Mortimer</a></span></li>
+      <li><a href="https://www.progressivepolicy.org/" target="_blank" rel="noopener">Progressive Policy Institute (PPI)</a><span class="rrole">Policy partner</span></li>
+    </ul>
+  </div>
     </div>
   </div>
 
